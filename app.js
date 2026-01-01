@@ -28,6 +28,8 @@ app.use(express.urlencoded({extened:true}));
 app.use(methodOverride("_method"));
 app.engine("ejs",ejsMate);
 
+// mongoose.set("strictQuery,false");
+
 const dburl = process.env.ATLASDB_URL;
 
 main().then(()=>{
